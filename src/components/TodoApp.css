@@ -1,0 +1,104 @@
+/* TodoApp.css */
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+.todo-container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.todo-container h1 {
+  text-align: center;
+  color: #333;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.todo-input button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.todo-item span {
+  flex-grow: 1;
+  cursor: pointer;
+  padding-right: 10px;
+}
+
+.todo-item span.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.todo-item input {
+  flex-grow: 1;
+  padding: 5px;
+  font-size: 16px;
+}
+
+.todo-item .buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  padding: 5px 10px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  background: #eee;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.filters button.active {
+  background: #2196f3;
+  color: white;
+  border-color: #2196f3;
+}
+
+.task-count {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+}
